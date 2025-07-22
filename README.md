@@ -28,4 +28,4 @@
 
 ### 📫 Contact Me:
 - 📧 Email: arbaazh163@gmail.com  
-- 💼 LinkedIn: [linkedin.com/in/arbaz-hussain](https://www.linkedin.com/in/muhammad-arbaaz-hussain-947299289/)
+- 💼 LinkedIn: [linkedin.com/in/arbaz-hussain](https://www.linkedin.com/in/marbaazhussain/)
