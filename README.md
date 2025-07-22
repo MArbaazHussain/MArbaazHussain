@@ -20,7 +20,7 @@
 ---
 
 ### 📂 Featured Projects:
-- 🎓 [School Management System](https://github.com/arbazhussain/school-management-system)
+- 🎓 [School Management System](https://github.com/MArbaazHussain/School-Management-System)
 - 🌦️ [Weather App](https://github.com/arbazhussain/weather-app)
 - 👨‍💻 [Portfolio Website](https://github.com/arbazhussain/portfolio)
 
